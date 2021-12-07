@@ -4,8 +4,7 @@ Then we created a [miro board](https://miro.com/app/board/o9J_losUiJk=/?invite_l
 
 During development, we used Architectural Decision Records(ADR) to show the thought process behind certain decisions we made that shaped the course of our project. You can find our ADRs [here](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/specs/adrs).
 
-- Retrospectives
-- CI/CD Pipelines
-- Sprint Review Meetings
-[team status video](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/videos/statusvideo1.mp4)
-- Final Project Video(Public/Private)
+Along with our weekly [sprint meetings](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/sprints) and [sprint reviews](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/sprint-review), we held two sprint retrospectives to discuss the highs and lows of the project so far. Products of the retrospective can be found [here](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/retro).
+
+[Team status video](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/videos/statusvideo1.mp4)
+Final Project Video(to be uploaded)
