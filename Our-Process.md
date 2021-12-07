@@ -1,15 +1,10 @@
-- Group Bonding
-- Group Kickoff, Repo, and Meeting Prep
-- Branding, Group Page and Video
-- Group Contract
-- Brainstorming
-- Starting Pitch
-- ADR
+To start off our project we had an initial group kickoff to meet the team members and begin to organize our group. We created our project repo, voted on our branding theme, decided on how and when we would meet up every week, and agreed on terms to put in our group contract. We then created our introductory [team video](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/videos/teamintro.mp4).
+
+Then we created a [miro board](https://miro.com/app/board/o9J_losUiJk=/?invite_link_id=336400361160) and began brainstorming for our project. We built user personas, user stories, fat marker designs, a project roadmap, flowcharts, and wireframes. Then we made a [project pitch slideshow](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/specs/pitch.pdf) and presented our plan to get the go-ahead.
+
+- ADR's
 - Retrospectives
 - CI/CD Pipelines
 - Sprint Review Meetings
-- Team Status Video
+[team status video](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/videos/statusvideo1.mp4)
 - Final Project Video(Public/Private)
-
-[Miro Brainstorming](https://miro.com/app/board/o9J_losUiJk=/?invite_link_id=336400361160)
-[Project Pitch](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/specs/pitch.pdf)
