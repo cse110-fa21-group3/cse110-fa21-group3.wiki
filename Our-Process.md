@@ -7,4 +7,5 @@ During development, we used Architectural Decision Records(ADR) to show the thou
 Along with our weekly [sprint meetings](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/sprints) and [sprint reviews](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/sprint-review), we held two sprint retrospectives to discuss the highs and lows of the project so far. Products of the retrospective can be found [here](https://github.com/cse110-fa21-group3/cse110-fa21-group3/tree/main/admin/meetings/retro).
 
 [Team status video](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/videos/statusvideo1.mp4)
+
 Final Project Video(to be uploaded)
