@@ -36,5 +36,5 @@
 14. After merging, team members then check the main branch for any errors or flaws in design that are created once more.
 15. Once this is all done, the former branch of the code will then be deleted.
 
-![CI/CD Pipeline Diagram](phase1.png)
+![CI/CD Pipeline Diagram](https://github.com/cse110-fa21-group3/cse110-fa21-group3/blob/main/admin/cipipeline/phase1.png)
 
